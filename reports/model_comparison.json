@@ -1,0 +1,20 @@
+{
+  "facebook/dinov2-small": {
+    "dimensions": 384,
+    "cold_local_load_seconds": 25.00909280000087,
+    "single_mean_ms": 73.29740000000129,
+    "batch_images_per_second": 18.620800015510312,
+    "threads": 4,
+    "resolution": 168,
+    "batch_size": 16
+  },
+  "facebook/dinov2-base": {
+    "dimensions": 768,
+    "cold_local_load_seconds": 1.0477104000001418,
+    "single_mean_ms": 167.10924374990554,
+    "batch_images_per_second": 6.608397488940739,
+    "threads": 4,
+    "resolution": 168,
+    "batch_size": 16
+  }
+}

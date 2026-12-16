@@ -1,0 +1,516 @@
+{
+  "source": "https://www.robots.ox.ac.uk/~vgg/data/dtd/download/dtd-r1.0.1.tar.gz",
+  "partition": 1,
+  "raw_images": 5640,
+  "usable_images": 5550,
+  "by_category": {
+    "banded": 120,
+    "blotchy": 120,
+    "braided": 120,
+    "bubbly": 118,
+    "bumpy": 120,
+    "chequered": 119,
+    "cobwebbed": 116,
+    "cracked": 120,
+    "crosshatched": 117,
+    "crystalline": 119,
+    "dotted": 103,
+    "fibrous": 120,
+    "flecked": 118,
+    "freckled": 120,
+    "frilly": 117,
+    "gauzy": 119,
+    "grid": 117,
+    "grooved": 120,
+    "honeycombed": 117,
+    "interlaced": 118,
+    "knitted": 119,
+    "lacelike": 120,
+    "lined": 117,
+    "marbled": 120,
+    "matted": 117,
+    "meshed": 118,
+    "paisley": 120,
+    "perforated": 118,
+    "pitted": 112,
+    "pleated": 116,
+    "polka-dotted": 120,
+    "porous": 117,
+    "potholed": 117,
+    "scaly": 119,
+    "smeared": 120,
+    "spiralled": 120,
+    "sprinkled": 120,
+    "stained": 119,
+    "stratified": 112,
+    "striped": 120,
+    "studded": 120,
+    "swirly": 119,
+    "veined": 119,
+    "waffled": 120,
+    "woven": 115,
+    "wrinkled": 118,
+    "zigzagged": 120
+  },
+  "by_split": {
+    "train": 1869,
+    "val": 1845,
+    "test": 1836
+  },
+  "rejected": {
+    "near": 73,
+    "exact": 17
+  },
+  "rejected_images": [
+    {
+      "image": "crosshatched/crosshatched_0131.jpg",
+      "reason": "near",
+      "kept": "crosshatched/crosshatched_0069.jpg"
+    },
+    {
+      "image": "dotted/dotted_0140.jpg",
+      "reason": "exact",
+      "kept": "dotted/dotted_0130.jpg"
+    },
+    {
+      "image": "dotted/dotted_0196.jpg",
+      "reason": "exact",
+      "kept": "dotted/dotted_0163.jpg"
+    },
+    {
+      "image": "dotted/dotted_0208.jpg",
+      "reason": "exact",
+      "kept": "dotted/dotted_0175.jpg"
+    },
+    {
+      "image": "lined/lined_0166.jpg",
+      "reason": "near",
+      "kept": "lined/lined_0037.jpg"
+    },
+    {
+      "image": "meshed/meshed_0182.jpg",
+      "reason": "near",
+      "kept": "meshed/meshed_0135.jpg"
+    },
+    {
+      "image": "perforated/perforated_0074.jpg",
+      "reason": "near",
+      "kept": "perforated/perforated_0057.jpg"
+    },
+    {
+      "image": "pitted/pitted_0122.jpg",
+      "reason": "near",
+      "kept": "pitted/pitted_0100.jpg"
+    },
+    {
+      "image": "stained/stained_0129.jpg",
+      "reason": "near",
+      "kept": "stained/stained_0070.jpg"
+    },
+    {
+      "image": "stratified/stratified_0114.jpg",
+      "reason": "near",
+      "kept": "stratified/stratified_0090.jpg"
+    },
+    {
+      "image": "woven/woven_0128.jpg",
+      "reason": "near",
+      "kept": "woven/woven_0064.jpg"
+    },
+    {
+      "image": "bubbly/bubbly_0134.jpg",
+      "reason": "near",
+      "kept": "bubbly/bubbly_0052.jpg"
+    },
+    {
+      "image": "bubbly/bubbly_0157.jpg",
+      "reason": "near",
+      "kept": "bubbly/bubbly_0149.jpg"
+    },
+    {
+      "image": "cobwebbed/cobwebbed_0049.jpg",
+      "reason": "near",
+      "kept": "cobwebbed/cobwebbed_0050.jpg"
+    },
+    {
+      "image": "cobwebbed/cobwebbed_0064.jpg",
+      "reason": "near",
+      "kept": "cobwebbed/cobwebbed_0080.jpg"
+    },
+    {
+      "image": "crosshatched/crosshatched_0140.jpg",
+      "reason": "near",
+      "kept": "crosshatched/crosshatched_0095.jpg"
+    },
+    {
+      "image": "dotted/dotted_0060.jpg",
+      "reason": "near",
+      "kept": "dotted/dotted_0131.jpg"
+    },
+    {
+      "image": "dotted/dotted_0134.jpg",
+      "reason": "exact",
+      "kept": "dotted/dotted_0125.jpg"
+    },
+    {
+      "image": "dotted/dotted_0165.jpg",
+      "reason": "exact",
+      "kept": "dotted/dotted_0198.jpg"
+    },
+    {
+      "image": "dotted/dotted_0171.jpg",
+      "reason": "exact",
+      "kept": "dotted/dotted_0146.jpg"
+    },
+    {
+      "image": "dotted/dotted_0182.jpg",
+      "reason": "exact",
+      "kept": "dotted/dotted_0151.jpg"
+    },
+    {
+      "image": "flecked/flecked_0090.jpg",
+      "reason": "near",
+      "kept": "flecked/flecked_0061.jpg"
+    },
+    {
+      "image": "frilly/frilly_0069.jpg",
+      "reason": "near",
+      "kept": "frilly/frilly_0035.jpg"
+    },
+    {
+      "image": "gauzy/gauzy_0172.jpg",
+      "reason": "near",
+      "kept": "gauzy/gauzy_0095.jpg"
+    },
+    {
+      "image": "grid/grid_0052.jpg",
+      "reason": "near",
+      "kept": "grid/grid_0032.jpg"
+    },
+    {
+      "image": "honeycombed/honeycombed_0099.jpg",
+      "reason": "near",
+      "kept": "honeycombed/honeycombed_0166.jpg"
+    },
+    {
+      "image": "honeycombed/honeycombed_0149.jpg",
+      "reason": "near",
+      "kept": "honeycombed/honeycombed_0059.jpg"
+    },
+    {
+      "image": "knitted/knitted_0091.jpg",
+      "reason": "near",
+      "kept": "knitted/knitted_0102.jpg"
+    },
+    {
+      "image": "matted/matted_0115.jpg",
+      "reason": "near",
+      "kept": "matted/matted_0073.jpg"
+    },
+    {
+      "image": "matted/matted_0150.jpg",
+      "reason": "near",
+      "kept": "matted/matted_0072.jpg"
+    },
+    {
+      "image": "perforated/perforated_0119.jpg",
+      "reason": "near",
+      "kept": "perforated/perforated_0057.jpg"
+    },
+    {
+      "image": "pitted/pitted_0004.jpg",
+      "reason": "near",
+      "kept": "pitted/pitted_0151.jpg"
+    },
+    {
+      "image": "pitted/pitted_0109.jpg",
+      "reason": "near",
+      "kept": "pitted/pitted_0151.jpg"
+    },
+    {
+      "image": "pitted/pitted_0116.jpg",
+      "reason": "near",
+      "kept": "pitted/pitted_0071.jpg"
+    },
+    {
+      "image": "pleated/pleated_0108.jpg",
+      "reason": "near",
+      "kept": "pleated/pleated_0095.jpg"
+    },
+    {
+      "image": "porous/porous_0110.jpg",
+      "reason": "near",
+      "kept": "porous/porous_0053.jpg"
+    },
+    {
+      "image": "porous/porous_0111.jpg",
+      "reason": "near",
+      "kept": "porous/porous_0092.jpg"
+    },
+    {
+      "image": "potholed/potholed_0045.jpg",
+      "reason": "near",
+      "kept": "potholed/potholed_0144.jpg"
+    },
+    {
+      "image": "potholed/potholed_0094.jpg",
+      "reason": "near",
+      "kept": "potholed/potholed_0080.jpg"
+    },
+    {
+      "image": "stratified/stratified_0070.jpg",
+      "reason": "near",
+      "kept": "stratified/stratified_0134.jpg"
+    },
+    {
+      "image": "stratified/stratified_0102.jpg",
+      "reason": "near",
+      "kept": "stratified/stratified_0069.jpg"
+    },
+    {
+      "image": "stratified/stratified_0123.jpg",
+      "reason": "near",
+      "kept": "stratified/stratified_0067.jpg"
+    },
+    {
+      "image": "stratified/stratified_0128.jpg",
+      "reason": "near",
+      "kept": "stratified/stratified_0098.jpg"
+    },
+    {
+      "image": "stratified/stratified_0140.jpg",
+      "reason": "near",
+      "kept": "stratified/stratified_0072.jpg"
+    },
+    {
+      "image": "stratified/stratified_0142.jpg",
+      "reason": "near",
+      "kept": "stratified/stratified_0099.jpg"
+    },
+    {
+      "image": "woven/woven_0019.jpg",
+      "reason": "near",
+      "kept": "woven/woven_0020.jpg"
+    },
+    {
+      "image": "chequered/chequered_0103.jpg",
+      "reason": "near",
+      "kept": "chequered/chequered_0178.jpg"
+    },
+    {
+      "image": "cobwebbed/cobwebbed_0030.jpg",
+      "reason": "near",
+      "kept": "cobwebbed/cobwebbed_0041.jpg"
+    },
+    {
+      "image": "cobwebbed/cobwebbed_0125.jpg",
+      "reason": "near",
+      "kept": "cobwebbed/cobwebbed_0075.jpg"
+    },
+    {
+      "image": "crosshatched/crosshatched_0092.jpg",
+      "reason": "near",
+      "kept": "crosshatched/crosshatched_0093.jpg"
+    },
+    {
+      "image": "crystalline/crystalline_0219.jpg",
+      "reason": "near",
+      "kept": "crystalline/crystalline_0111.jpg"
+    },
+    {
+      "image": "dotted/dotted_0133.jpg",
+      "reason": "exact",
+      "kept": "dotted/dotted_0143.jpg"
+    },
+    {
+      "image": "dotted/dotted_0136.jpg",
+      "reason": "exact",
+      "kept": "dotted/dotted_0149.jpg"
+    },
+    {
+      "image": "dotted/dotted_0185.jpg",
+      "reason": "exact",
+      "kept": "dotted/dotted_0154.jpg"
+    },
+    {
+      "image": "dotted/dotted_0186.jpg",
+      "reason": "exact",
+      "kept": "dotted/dotted_0155.jpg"
+    },
+    {
+      "image": "dotted/dotted_0188.jpg",
+      "reason": "exact",
+      "kept": "dotted/dotted_0156.jpg"
+    },
+    {
+      "image": "dotted/dotted_0199.jpg",
+      "reason": "exact",
+      "kept": "dotted/dotted_0166.jpg"
+    },
+    {
+      "image": "dotted/dotted_0203.jpg",
+      "reason": "exact",
+      "kept": "dotted/dotted_0001.jpg"
+    },
+    {
+      "image": "dotted/dotted_0206.jpg",
+      "reason": "exact",
+      "kept": "dotted/dotted_0173.jpg"
+    },
+    {
+      "image": "dotted/dotted_0207.jpg",
+      "reason": "exact",
+      "kept": "dotted/dotted_0174.jpg"
+    },
+    {
+      "image": "flecked/flecked_0063.jpg",
+      "reason": "near",
+      "kept": "flecked/flecked_0089.jpg"
+    },
+    {
+      "image": "frilly/frilly_0053.jpg",
+      "reason": "near",
+      "kept": "frilly/frilly_0078.jpg"
+    },
+    {
+      "image": "frilly/frilly_0054.jpg",
+      "reason": "near",
+      "kept": "frilly/frilly_0075.jpg"
+    },
+    {
+      "image": "grid/grid_0035.jpg",
+      "reason": "near",
+      "kept": "meshed/meshed_0044.jpg"
+    },
+    {
+      "image": "grid/grid_0129.jpg",
+      "reason": "near",
+      "kept": "grid/grid_0107.jpg"
+    },
+    {
+      "image": "honeycombed/honeycombed_0126.jpg",
+      "reason": "near",
+      "kept": "honeycombed/honeycombed_0136.jpg"
+    },
+    {
+      "image": "interlaced/interlaced_0099.jpg",
+      "reason": "near",
+      "kept": "interlaced/interlaced_0184.jpg"
+    },
+    {
+      "image": "interlaced/interlaced_0194.jpg",
+      "reason": "near",
+      "kept": "interlaced/interlaced_0002.jpg"
+    },
+    {
+      "image": "lined/lined_0047.jpg",
+      "reason": "near",
+      "kept": "lined/lined_0023.jpg"
+    },
+    {
+      "image": "lined/lined_0061.jpg",
+      "reason": "near",
+      "kept": "lined/lined_0062.jpg"
+    },
+    {
+      "image": "matted/matted_0136.jpg",
+      "reason": "near",
+      "kept": "matted/matted_0069.jpg"
+    },
+    {
+      "image": "meshed/meshed_0189.jpg",
+      "reason": "near",
+      "kept": "meshed/meshed_0107.jpg"
+    },
+    {
+      "image": "pitted/pitted_0002.jpg",
+      "reason": "near",
+      "kept": "pitted/pitted_0124.jpg"
+    },
+    {
+      "image": "pitted/pitted_0049.jpg",
+      "reason": "near",
+      "kept": "pitted/pitted_0101.jpg"
+    },
+    {
+      "image": "pitted/pitted_0148.jpg",
+      "reason": "near",
+      "kept": "pitted/pitted_0061.jpg"
+    },
+    {
+      "image": "pitted/pitted_0156.jpg",
+      "reason": "near",
+      "kept": "pitted/pitted_0070.jpg"
+    },
+    {
+      "image": "pleated/pleated_0086.jpg",
+      "reason": "near",
+      "kept": "pleated/pleated_0084.jpg"
+    },
+    {
+      "image": "pleated/pleated_0123.jpg",
+      "reason": "near",
+      "kept": "pleated/pleated_0044.jpg"
+    },
+    {
+      "image": "pleated/pleated_0153.jpg",
+      "reason": "near",
+      "kept": "pleated/pleated_0050.jpg"
+    },
+    {
+      "image": "porous/porous_0077.jpg",
+      "reason": "near",
+      "kept": "porous/porous_0066.jpg"
+    },
+    {
+      "image": "potholed/potholed_0104.jpg",
+      "reason": "exact",
+      "kept": "potholed/potholed_0140.jpg"
+    },
+    {
+      "image": "scaly/scaly_0174.jpg",
+      "reason": "near",
+      "kept": "scaly/scaly_0193.jpg"
+    },
+    {
+      "image": "stratified/stratified_0160.jpg",
+      "reason": "near",
+      "kept": "stratified/stratified_0089.jpg"
+    },
+    {
+      "image": "swirly/swirly_0079.jpg",
+      "reason": "near",
+      "kept": "swirly/swirly_0056.jpg"
+    },
+    {
+      "image": "veined/veined_0183.jpg",
+      "reason": "near",
+      "kept": "veined/veined_0094.jpg"
+    },
+    {
+      "image": "woven/woven_0078.jpg",
+      "reason": "near",
+      "kept": "woven/woven_0076.jpg"
+    },
+    {
+      "image": "woven/woven_0086.jpg",
+      "reason": "near",
+      "kept": "woven/woven_0021.jpg"
+    },
+    {
+      "image": "woven/woven_0110.jpg",
+      "reason": "near",
+      "kept": "woven/woven_0063.jpg"
+    },
+    {
+      "image": "wrinkled/wrinkled_0037.jpg",
+      "reason": "near",
+      "kept": "wrinkled/wrinkled_0023.jpg"
+    },
+    {
+      "image": "wrinkled/wrinkled_0125.jpg",
+      "reason": "near",
+      "kept": "wrinkled/wrinkled_0067.jpg"
+    }
+  ]
+}

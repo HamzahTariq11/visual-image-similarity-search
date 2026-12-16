@@ -1,0 +1,49 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.6",
+  "processor": "AMD Ryzen 5 5600 6-Core Processor",
+  "device": "cpu",
+  "torch_threads": 4,
+  "batch_size": 16,
+  "corpus_size": 5550,
+  "dimensions": [
+    384,
+    32,
+    64
+  ],
+  "single_image": {
+    "deep": {
+      "mean_ms": 59.74810555562726,
+      "p95_ms": 67.22272500019244
+    },
+    "texture": {
+      "mean_ms": 33.665369444457205,
+      "p95_ms": 35.86237499894196
+    },
+    "colour": {
+      "mean_ms": 6.73946388885977,
+      "p95_ms": 13.131825000527897
+    },
+    "decode": {
+      "mean_ms": 7.662738888838147,
+      "p95_ms": 10.245500000564789
+    },
+    "total": {
+      "mean_ms": 107.84855833334304,
+      "p95_ms": 120.39599999980055
+    }
+  },
+  "batch_images": 96,
+  "batched_features_images_per_second": 12.089774129016734,
+  "top_10_search": {
+    "faiss": {
+      "mean_ms": 2.3636604166010025,
+      "p95_ms": 2.85854499998095
+    },
+    "custom_weights": {
+      "mean_ms": 2.778818749940607,
+      "p95_ms": 3.2430899997962115
+    }
+  },
+  "faiss_bytes": 10700490
+}

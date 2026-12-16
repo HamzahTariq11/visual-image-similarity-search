@@ -1,0 +1,21 @@
+{
+  "same_category_pairs": 73039,
+  "different_category_pairs": 3358445,
+  "feature_groups": {
+    "DINOv2": {
+      "same_category_mean_cosine": 0.3626188548914699,
+      "different_category_mean_cosine": 0.08927760464908548,
+      "mean_gap": 0.2733412502423844
+    },
+    "Gabor": {
+      "same_category_mean_cosine": 0.8308831909330081,
+      "different_category_mean_cosine": 0.7946240586076603,
+      "mean_gap": 0.03625913232534783
+    },
+    "HSV": {
+      "same_category_mean_cosine": 0.6107217883350191,
+      "different_category_mean_cosine": 0.5716628045920619,
+      "mean_gap": 0.03905898374295724
+    }
+  }
+}

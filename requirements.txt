@@ -1,0 +1,11 @@
+torch==2.9.1
+transformers==4.57.6
+numpy==2.4.2
+opencv-python-headless==4.13.0.92
+faiss-cpu==1.13.2
+pillow==12.1.1
+streamlit==1.54.0
+matplotlib==3.10.8
+pytest==9.0.2
+PyYAML==6.0.3
+filelock==4.6.1
